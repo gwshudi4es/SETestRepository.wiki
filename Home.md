@@ -7,7 +7,7 @@
 <li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Introduction">Introduction</a>: purpose, definitions, formula, references</li>
 <li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Product">Product</a>: overall description, interfaces, product functions, constraints</li>
 <li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Requirements">Requirements</a>: external interfaces, <strong>detailed description of every functional requirement</strong>, performance, attributes, known issues</li>
-<li><a href="https://claude.ai/chat/Traceability">Traceability</a>: requirements, functions in the code, issues and iterations</li>
+<li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Traceability">Traceability</a>: requirements, functions in the code, issues and iterations</li>
 </ul>
 <h2>Status of the requirements</h2>
 
@@ -31,7 +31,7 @@ A console C++ program that builds a table of y(x) for the piecewise function of 
 - [[Introduction](https://github.com/gwshudi4es/SETestRepository/wiki/Introduction)](Introduction): purpose, definitions, formula, references
 - [[Product](https://github.com/gwshudi4es/SETestRepository/wiki/Product)](Product): overall description, interfaces, product functions, constraints
 - [[Requirements](https://github.com/gwshudi4es/SETestRepository/wiki/Requirements)](Requirements): external interfaces, **detailed description of every functional requirement**, performance, attributes, known issues
-- [[Traceability](https://claude.ai/chat/Traceability)](Traceability): requirements, functions in the code, issues and iterations
+- [[Traceability](https://github.com/gwshudi4es/SETestRepository/wiki/Traceability)](Traceability): requirements, functions in the code, issues and iterations
 
 ## Status of the requirements
 
