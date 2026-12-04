@@ -9,13 +9,7 @@
 <li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Requirements">Requirements</a>: external interfaces, <strong>detailed description of every functional requirement</strong>, performance, attributes, known issues</li>
 <li><a href="https://github.com/gwshudi4es/SETestRepository/wiki/Traceability">Traceability</a>: requirements, functions in the code, issues and iterations</li>
 </ul>
-<h2>Status of the requirements</h2>
 
-</body></html><!--EndFragment-->
-</body>
-</html># Function Tabulation Program: SRS
-
-A console C++ program that builds a table of y(x) for the piecewise function of **Variant 14** over the range [a, b] with a fixed step. This wiki is the Software Requirements Specification (SRS) of the program. Every functional requirement has its own detailed description.
 
 ## Status of the requirements
 
