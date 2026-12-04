@@ -10,19 +10,6 @@ EI-2 | Hardware interface | A standard keyboard for the input and a monitor for 
 EI-3 | Software interface | The program uses only the C++ standard library (C++14 or higher). No third-party libraries and no databases.
 EI-4 | Communication interface | The program is self-contained and works without a network.
 
-</body></html><!--EndFragment-->
-</body>
-</html># 3. Specific requirements
-
-## 3.1 External interface requirements
-
-| ID | Interface | Requirement |
-| --- | --- | --- |
-| EI-1 | Console | The program reads from the standard input and writes to the standard output. Every input is a whole line finished with Enter. |
-| EI-2 | Hardware interface | A standard keyboard for the input and a monitor for the text output. No direct access to hardware is required. |
-| EI-3 | Software interface | The program uses only the C++ standard library (C++14 or higher). No third-party libraries and no databases. |
-| EI-4 | Communication interface | The program is self-contained and works without a network. |
-
 ## 3.2 Functional requirements
 
 Every functional requirement is connected with the issues of the GitHub project (the column Source in section 3.2.1) and with the function of the code that implements it (the row Implemented by). The tables of this section give a short overview; **section 3.2.1 gives the full description of every requirement.**
