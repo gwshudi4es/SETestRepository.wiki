@@ -31,47 +31,47 @@ Every functional requirement is connected with the issues of the GitHub project 
 
 | ID | Requirement | Verification | Status |
 | --- | --- | --- | --- |
-| [[FR-1.1](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-11-display-of-the-main-menu)](#fr-11-display-of-the-main-menu) | On start and after every finished action the program shows the main menu with three options. | Manual console check | Implemented |
-| [[FR-1.2](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-12-reading-of-the-menu-choice)](#fr-12-reading-of-the-menu-choice) | The menu choice is read as a whole line and must be exactly one integer. | Manual console check | Implemented |
-| [[FR-1.3](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-13-handling-of-an-invalid-menu-choice)](#fr-13-handling-of-an-invalid-menu-choice) | Wrong menu input gives an error message and the menu prompt again. | Manual console check | Implemented |
-| [[FR-1.4](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-14-exit-from-the-program)](#fr-14-exit-from-the-program) | Option 3 shows a farewell message and terminates the program. | Manual console check | Implemented |
+| FR-1.1 | On start and after every finished action the program shows the main menu with three options. | Manual console check | Implemented |
+| FR-1.2 | The menu choice is read as a whole line and must be exactly one integer. | Manual console check | Implemented |
+| FR-1.3 | Wrong menu input gives an error message and the menu prompt again. | Manual console check | Implemented |
+| FR-1.4 | Option 3 shows a farewell message and terminates the program. | Manual console check | Implemented |
 
 ### Input of parameters
 
 | ID | Requirement | Verification | Status |
 | --- | --- | --- | --- |
-| [[FR-2.1](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-21-reading-of-numbers-line-by-line)](#fr-21-reading-of-numbers-line-by-line) | Each parameter is read as a whole line that holds exactly one number. | Manual console check | Implemented |
-| [[FR-2.2](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-22-input-of-the-range-start-a)](#fr-22-input-of-the-range-start-a) | The parameter a accepts any real number. | Manual console check | Implemented |
-| [[FR-2.3](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-23-input-of-the-range-end-b)](#fr-23-input-of-the-range-end-b) | The parameter b must be a real number with b >= a. | Manual console check | Implemented |
-| [[FR-2.4](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-24-input-of-the-step)](#fr-24-input-of-the-step) | The step must be a real number greater than 0. | Manual console check | Implemented |
-| [[FR-2.5](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-25-input-of-the-parameter-n)](#fr-25-input-of-the-parameter-n) | The parameter n must be an integer greater than or equal to 5. | Manual console check | Implemented |
-| [[FR-2.6](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-26-order-of-the-input-and-validation-of-every-parameter)](#fr-26-order-of-the-input-and-validation-of-every-parameter) | The parameters are entered in the order a, b, step, n, and each one is checked before the next. | Manual console check | Implemented |
-| [[FR-2.7](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-27-retry-or-exit-after-an-invalid-input)](#fr-27-retry-or-exit-after-an-invalid-input) | After an error the user chooses to retry the same parameter or go back to the main menu. | Manual console check | Implemented |
+| FR-2.1 | Each parameter is read as a whole line that holds exactly one number. | Manual console check | Implemented |
+| FR-2.2 | The parameter a accepts any real number. | Manual console check | Implemented |
+| FR-2.3 | The parameter b must be a real number with b >= a. | Manual console check | Implemented |
+| FR-2.4 | The step must be a real number greater than 0. | Manual console check | Implemented |
+| FR-2.5 | The parameter n must be an integer greater than or equal to 5. | Manual console check | Implemented |
+| FR-2.6 | The parameters are entered in the order a, b, step, n, and each one is checked before the next. | Manual console check | Implemented |
+| FR-2.7 | After an error the user chooses to retry the same parameter or go back to the main menu. | Manual console check | Implemented |
 
 ### Calculation
 
 | ID | Requirement | Verification | Status |
 | --- | --- | --- | --- |
-| [[FR-3.1](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-31-selection-of-the-branch-of-the-formula)](#fr-31-selection-of-the-branch-of-the-formula) | The branch depends on x: x < -4 uses the first expression, x >= -4 the second. | Reference check (see FR-3.2 and FR-3.3) | Implemented. Defect K-1 (see section 3.7) |
-| [[FR-3.2](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-32-calculation-of-the-first-expression-x---4)](#fr-32-calculation-of-the-first-expression-x---4) | y = product of (j+2)x for j = -1..3, plus 3 times the sum of (12i + 1/x) for i = 3..n. | Reference check: values from the criteria | Implemented |
-| [[FR-3.3](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-33-calculation-of-the-second-expression-x---4)](#fr-33-calculation-of-the-second-expression-x---4) | y = sum for i = 0..n+1 of the product for j = 1..n-3 of (i + j + i/j) squared. | Reference check: values from the criteria | Implemented |
-| [[FR-3.4](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-34-tabulation-of-the-function-over-the-range)](#fr-34-tabulation-of-the-function-over-the-range) | x starts at a and grows by step while x does not exceed b. | Manual console check | Implemented. Defect K-1 (see section 3.7) |
+| FR-3.1 | The branch depends on x: x < -4 uses the first expression, x >= -4 the second. | Reference check (see FR-3.2 and FR-3.3) | Implemented. Defect K-1 (see section 3.7) |
+| FR-3.2 | y = product of (j+2)x for j = -1..3, plus 3 times the sum of (12i + 1/x) for i = 3..n. | Reference check: values from the criteria | Implemented |
+| FR-3.3 | y = sum for i = 0..n+1 of the product for j = 1..n-3 of (i + j + i/j) squared. | Reference check: values from the criteria | Implemented |
+| FR-3.4 | x starts at a and grows by step while x does not exceed b. | Manual console check | Implemented. Defect K-1 (see section 3.7) |
 
 ### Output of results
 
 | ID | Requirement | Verification | Status |
 | --- | --- | --- | --- |
-| [[FR-4.1](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-41-format-of-the-result-table)](#fr-41-format-of-the-result-table) | A framed table with the columns Step, x, y and Branch; x and y have 4 decimal places. | Manual console check | Implemented |
-| [[FR-4.2](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-42-branch-label-in-every-row)](#fr-42-branch-label-in-every-row) | Every row shows which branch was used: "x < -4" or "x >= -4". | Manual console check | Implemented |
-| [[FR-4.3](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-43-message-about-the-end-of-the-calculation)](#fr-43-message-about-the-end-of-the-calculation) | After the table the program prints "Calculation completed.". | Manual console check | Implemented |
-| [[FR-4.4](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-44-retry-or-exit-after-the-calculation)](#fr-44-retry-or-exit-after-the-calculation) | After the table the user can start a new calculation or return to the main menu. | Manual console check | Implemented |
+| FR-4.1 | A framed table with the columns Step, x, y and Branch; x and y have 4 decimal places. | Manual console check | Implemented |
+| FR-4.2 | Every row shows which branch was used: "x < -4" or "x >= -4". | Manual console check | Implemented |
+| FR-4.3 | After the table the program prints "Calculation completed.". | Manual console check | Implemented |
+| FR-4.4 | After the table the user can start a new calculation or return to the main menu. | Manual console check | Implemented |
 
 ### Formula information
 
 | ID | Requirement | Verification | Status |
 | --- | --- | --- | --- |
-| [[FR-5.1](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-51-display-of-the-formula-information)](#fr-51-display-of-the-formula-information) | Option 2 shows the formula of Variant 14 in text form and the input constraints. | Manual console check | Implemented |
-| [[FR-5.2](https://claude.ai/chat/f26b707c-d5cb-4b80-bf71-f7fbb6ac767c#fr-52-return-from-the-formula-information)](#fr-52-return-from-the-formula-information) | After Enter the program returns to the main menu. | Manual console check | Implemented. Defect K-2 (see section 3.7) |
+| FR-5.1 | Option 2 shows the formula of Variant 14 in text form and the input constraints. | Manual console check | Implemented |
+| FR-5.2 | After Enter the program returns to the main menu. | Manual console check | Implemented. Defect K-2 (see section 3.7) |
 
 ### Work with files (planned)
 
