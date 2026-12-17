@@ -31,5 +31,5 @@ Total: 23 functional requirements: 18 implemented, 3 implemented with a known de
 | Iteration 1: Domain modelling | Lab 1 | Activity and Use Case diagrams. Done |
 | Iteration 2: Coding | Lab 2 | Console application in C++. Done |
 | Iteration 3: Planning | Lab 3 | GitHub repository, labels, milestones, issues, git workflow. Done |
-| Iteration 4: SRS | Lab 4 | This specification. In progress |
-| Iteration 5: Testing | Lab 5 | Refactoring, exception handling, unit tests. Planned |
+| Iteration 4: SRS | Lab 4 | This specification. Done |
+| Iteration 5: Testing | Lab 5 | Refactoring, exception handling, unit tests. Done |
